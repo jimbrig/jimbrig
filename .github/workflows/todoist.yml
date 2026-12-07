@@ -2,13 +2,11 @@ name: Todoist Readme
 
 on:
   workflow_dispatch:
-  workflow_run:
-    workflows: [Update GitHub Profile]
-    types:
-      - completed
 
 jobs:
   update-readme:
+    # Paused. Restore the trigger and remove this guard to re-enable.
+    if: ${{ false }}
     name: Todoist Update
     runs-on: ubuntu-latest
     steps:
