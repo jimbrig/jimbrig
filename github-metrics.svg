@@ -82,7 +82,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            34782 Commits
+                            34783 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -2371,7 +2371,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>aws-samples/sample-data-agent-on-duckdb</span>
-                                        <span>starred 5 hours ago</span>
+                                        <span>starred 6 hours ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Governed data agent on Amazon Bedrock AgentCore: DuckDB embedded in the agent reads Amazon S3 Tables in place; row/column governance and a cost gate are compiled into every SQL statement before it runs, with AWS Lake Formation as the policy authority.</div>
@@ -2424,7 +2424,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>TerraLabAI/geoai-skills</span>
-                                        <span>starred 5 hours ago</span>
+                                        <span>starred 6 hours ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Geospatial AI skills for coding agents: CRS and measurements, PyQGIS for QGIS 4, Sentinel-2 indices, open imagery and map data, geoprocessing, object detection prep, map QA.</div>
@@ -2477,7 +2477,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>teaguesterling/duckdb_mcp</span>
-                                        <span>starred 5 hours ago</span>
+                                        <span>starred 6 hours ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">A simple MCP server extension for DuckDB</div>
@@ -2530,7 +2530,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>chrislyonsKY/geoflow-stac-mcp</span>
-                                        <span>starred 5 hours ago</span>
+                                        <span>starred 6 hours ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">An analytical MCP server for SpatioTemporal Asset Catalogs. Safely orchestrates AI-driven spatial workflows and pushes compute to the edge using Rust and DuckDB.</div>
@@ -2583,7 +2583,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>portolan-mirrors/us-census-catalog</span>
-                                        <span>starred 1 day ago</span>
+                                        <span>starred 2 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">
@@ -2637,7 +2637,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>portolan-mirrors/us-federal-data</span>
-                                        <span>starred 1 day ago</span>
+                                        <span>starred 2 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">US federal data catalog: cloud-native mirrors of federal agency datasets (BLS, BEA, EIA, CDC, FEMA, NCES, MSHA, NPS, FAA, USACE, DoD, FHWA/BTS)</div>
@@ -2690,7 +2690,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>portolan-mirrors/firms-catalog</span>
-                                        <span>starred 1 day ago</span>
+                                        <span>starred 2 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Cloud-native mirror of NASA FIRMS active fire detections (MODIS + VIIRS, 2000-present), updated hourly</div>
@@ -2791,7 +2791,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>boettiger-lab/duckdb.agent</span>
-                                        <span>starred 4 days ago</span>
+                                        <span>starred 5 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">
@@ -2983,7 +2983,7 @@ Successful history of identifying patterns, making interpretations, and producin
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 23 Dec 2026, 14:08:38 (timezone America/New_York) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 23 Dec 2026, 15:09:20 (timezone America/New_York) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
